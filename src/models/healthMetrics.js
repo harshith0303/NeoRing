@@ -5,7 +5,7 @@ export const healthMetrics = [
         title: 'ECG Monitoring',
         value: 'Clinical Grade',
         description: 'Detect atrial fibrillation or irregularities with clinical precision.',
-        image: '/images/ECG.jpg'
+        image: '/images/ECG.jpeg'
     },
     {
         id: 'hr',
